@@ -1,0 +1,7 @@
+{
+  "name": "OmniPOS - Advanced Business Management",
+  "description": "A comprehensive Point of Sale system featuring inventory management with recipe-based deduction, shift tracking, real-time analytics, and AI-powered business insights using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
